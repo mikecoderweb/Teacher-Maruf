@@ -2,7 +2,7 @@ import { useLanguage } from '../i18n/LanguageContext.jsx';
 
 const LANGUAGES = [
   { code: 'en', label: 'EN', name: 'English' },
-  { code: 'uz', label: 'UZ', name: 'Özbekça' },
+  { code: 'uz', label: 'UZ', name: 'O‘zbekcha' },
   { code: 'ru', label: 'RU', name: 'Русский' },
 ];
 

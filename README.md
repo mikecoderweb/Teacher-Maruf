@@ -4,7 +4,11 @@ React + Vite + Tailwind CSS + Framer Motion. Single-page, bilingual (EN / UZ).
 
 ## Quick start
 
+Requires Node.js 18+ and Git.
+
 ```bash
+git clone https://github.com/mikecoderweb/Teacher-Maruf.git
+cd Teacher-Maruf
 npm install
 npm run dev        # http://localhost:5173
 npm run build      # production build in /dist

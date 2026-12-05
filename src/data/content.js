@@ -31,7 +31,7 @@ export const COURSES = [
     name: { en: 'Group Basic', uz: 'Guruh Basic', ru: 'Групповой Basic' },
     desc: {
       en: 'A structured group course to build daily speaking habits.',
-      uz: 'Kundalik gapirish odatini shakllantiruvchi tizimli guruh kursi.',
+      uz: 'Kundalik gapiriş odatini şakllantiruvçi tizimli guruh kursi.',
       ru: 'Структурированный групповой курс для ежедневной практики разговорной речи.',
     },
     included: {
@@ -48,7 +48,7 @@ export const COURSES = [
     name: { en: 'Group Intensive', uz: 'Guruh Intensive', ru: 'Групповой Intensive' },
     desc: {
       en: 'Five group lessons a week for faster progress.',
-      uz: 'Tezroq natija uchun haftasiga besh guruh darsi.',
+      uz: 'Tezroq natija uçun haftasiga beş guruh darsi.',
       ru: 'Пять групповых занятий в неделю для более быстрого прогресса.',
     },
     included: {
@@ -82,7 +82,7 @@ export const COURSES = [
     name: { en: 'Individual Standard', uz: 'Individual Standard', ru: 'Индивидуальный Standard' },
     desc: {
       en: 'One-to-one lessons with more frequent practice.',
-      uz: 'Ko‘proq mashq bilan bir-biriga bir darslar.',
+      uz: 'Köproq maşq bilan bir-biriga bir darslar.',
       ru: 'Индивидуальные занятия с более частой практикой.',
     },
     included: {
@@ -99,7 +99,7 @@ export const COURSES = [
     name: { en: 'Individual Premium', uz: 'Individual Premium', ru: 'Индивидуальный Premium' },
     desc: {
       en: 'Our most intensive one-to-one track, five lessons every week.',
-      uz: 'Eng jadal individual kurs — haftasiga besh dars.',
+      uz: 'Eng jadal individual kurs — haftasiga beş dars.',
       ru: 'Наш самый интенсивный индивидуальный формат — пять занятий в неделю.',
     },
     included: {
@@ -125,7 +125,7 @@ export const TESTIMONIALS = [
     id: 't1',
     student: 'Zukhra I.',
     speaking: '7.5',
-    original: 'I adore your lessons teacher. Thank you very much. Allahim rozi bo‘lsin Ustoz. Umuman 7 uxlab tushimga kirmagan.',
+    original: 'I adore your lessons teacher. Thank you very much. Allahim rozi bölsin Ustoz. Umuman 7 uxlab tuşimga kirmagan.',
     en: 'I adore your lessons, teacher. Thank you very much. May Allah bless you, Ustoz. I never even dreamed of a 7.',
     ru: 'Обожаю ваши занятия, учитель. Большое спасибо. Пусть Аллах вас благословит, Устоз. Я даже не ожидала 7.',
   },
@@ -141,7 +141,7 @@ export const TESTIMONIALS = [
     id: 't3',
     student: 'Manzura',
     speaking: '7.0',
-    original: 'Bergan bilimlaringizga rozi bo‘ling katta rahmat sizga',
+    original: 'Bergan bilimlaringizga rozi böling katta rahmat sizga',
     en: 'Thank you very much for the knowledge you gave me.',
     ru: 'Большое спасибо за знания, которыми вы со мной поделились.',
   },
@@ -149,7 +149,7 @@ export const TESTIMONIALS = [
     id: 't4',
     student: 'Marhabo',
     speaking: '8.0',
-    original: 'Yana qayta tayyorlanadigan bo‘ldim, lekin speakingdan 8 chiqishi xayolimga ham kelmagandi.',
+    original: 'Yana qayta tayyorlanadigan böldim, lekin speakingdan 8 çiqişi xayolimga ham kelmagandi.',
     en: 'I will prepare again, but I never even imagined getting an 8 in speaking.',
     ru: 'Я снова буду готовиться, но даже не мечтала получить 8 в Speaking.',
   },
@@ -181,7 +181,7 @@ export const CHANNELS = {
 // Book reader feedback (anonymous).
 export const BOOK_REVIEW = {
   en: 'Okay, good. There are a lot of structures, and I have already gone through them. Starting the workbook today.',
-  uz: 'Ha, ma’qul. Juda ko‘p structure bor ekan, men chiqarib ham bo‘ldim. Bugundan workbook ni ishlashni boshlayman.',
+  uz: 'Ha, ma’qul. Juda köp structure bor ekan, men çiqarib ham böldim. Bugundan workbook ni işlaşni boşlayman.',
   ru: 'Хорошо. Структур очень много, я уже прошла их. Сегодня начну работать с workbook.',
 };
 
@@ -191,7 +191,7 @@ export const REG_FEEDBACK = [
     id: 'f1',
     text: {
       en: 'The service is perfect.',
-      uz: 'Servis juda zo‘r.',
+      uz: 'Servis juda zör.',
       ru: 'Сервис отличный.',
     },
   },
@@ -199,7 +199,7 @@ export const REG_FEEDBACK = [
     id: 'f2',
     text: {
       en: "It was the perfect service I've ever received.",
-      uz: 'Hayotimda olgan eng zo‘r servis.',
+      uz: 'Hayotimda olgan eng zör servis.',
       ru: 'Это лучший сервис, который я когда-либо получала.',
     },
   },
@@ -207,7 +207,7 @@ export const REG_FEEDBACK = [
     id: 'f3',
     text: {
       en: "I couldn't solve my problem for three days, but they fixed it in no time. Great service!",
-      uz: 'Uch kun muammoni hal qila olmadim, ular bir zumda hal qilishdi. Zo‘r servis!',
+      uz: 'Uç kun muammoni hal qila olmadim, ular bir zumda hal qilişdi. Zör servis!',
       ru: 'Три дня не могла решить свою проблему, а они решили её очень быстро. Отличный сервис!',
     },
   },
@@ -215,7 +215,7 @@ export const REG_FEEDBACK = [
     id: 'f4',
     text: {
       en: 'They helped me register for my IELTS exam quickly and smoothly, and answered all my questions patiently.',
-      uz: 'IELTS imtihoniga ro‘yxatdan o‘tishda tez va silliq yordam berishdi, barcha savollarimga sabr bilan javob berishdi.',
+      uz: 'IELTS imtihoniga röyxatdan ötişda tez va silliq yordam berişdi, barça savollarimga sabr bilan javob berişdi.',
       ru: 'Быстро и без проблем помогли зарегистрироваться на экзамен IELTS и терпеливо ответили на все вопросы.',
     },
   },
@@ -223,7 +223,7 @@ export const REG_FEEDBACK = [
     id: 'f5',
     text: {
       en: "I've been using this service for 2 years. Whatever the problem, they always solve it. Thank you so much.",
-      uz: 'Men bu servisdan 2 yildan beri foydalanaman, qanday muammo bo‘lsa ham doim hal qilishgan. Rahmat katta.',
+      uz: 'Men bu servisdan 2 yildan beri foydalanaman, qanday muammo bölsa ham doim hal qilişgan. Rahmat katta.',
       ru: 'Пользуюсь этим сервисом 2 года. Какая бы ни была проблема, её всегда решают. Огромное спасибо.',
     },
   },
@@ -231,7 +231,7 @@ export const REG_FEEDBACK = [
     id: 'f6',
     text: {
       en: 'They even changed my exam date for me, with no extra fees.',
-      uz: 'Imtihon sanamni qayta o‘zgartirib ham berishdi, hech qanday ortiqcha to‘lovsiz.',
+      uz: 'Imtihon sanamni qayta özgartirib ham berişdi, heç qanday ortiqça tölovsiz.',
       ru: 'Даже перенесли мою дату экзамена без каких-либо доплат.',
     },
   },

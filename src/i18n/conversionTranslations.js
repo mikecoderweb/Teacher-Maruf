@@ -63,7 +63,7 @@ export const conversionTranslations = {
 
     nav_faq: 'FAQ',
     write_tg: 'Message on Telegram',
-    hero_title: 'Speak English and get a high IELTS score.',
+    hero_title: 'English Speaking Coach',
     hero_sub: 'Speaking courses, books, mock tests and IELTS registration help with Teacher Maruf, all in one place.',
     hero_cta: 'Message on Telegram',
     hero_cta2: 'See course prices',

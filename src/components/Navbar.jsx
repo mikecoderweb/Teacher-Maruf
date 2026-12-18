@@ -5,19 +5,21 @@ import { useLanguage } from '../i18n/LanguageContext.jsx';
 import Brand from './Brand.jsx';
 import LanguageSwitcher from './LanguageSwitcher.jsx';
 import ThemeToggle from './ThemeToggle.jsx';
+import { useTelegram } from '../lib/useTelegram.js';
 
 const LINKS = [
-  { href: '#about', key: 'nav_about' },
-  { href: '#courses', key: 'nav_courses' },
-  { href: '#mock', key: 'nav_mock' },
-  { href: '#books', key: 'nav_books' },
   { href: '#results', key: 'nav_results' },
+  { href: '#courses', key: 'nav_courses' },
+  { href: '#books', key: 'nav_books' },
+  { href: '#mock', key: 'nav_mock' },
   { href: '#registration', key: 'nav_registration' },
-  { href: '#contact', key: 'nav_contact' },
+  { href: '#about', key: 'nav_about' },
+  { href: '#faq', key: 'nav_faq' },
 ];
 
 export default function Navbar() {
   const { t } = useLanguage();
+  const tg = useTelegram();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState('');
@@ -94,8 +96,8 @@ export default function Navbar() {
         <div className="hidden items-center gap-3 xl:flex">
           <LanguageSwitcher />
           <ThemeToggle />
-          <a href="#contact" className="btn-primary !px-5 !py-2.5">
-            {t('enroll')}
+          <a {...tg(t('topic_general'), 'navbar')} className="btn-primary !px-5 !py-2.5">
+            {t('write_tg')}
           </a>
         </div>
 
@@ -157,8 +159,8 @@ export default function Navbar() {
             <div className="mt-5 flex items-center justify-between gap-4 border-t border-ink/10 pt-5">
               <LanguageSwitcher />
               <ThemeToggle />
-              <a href="#contact" onClick={close} className="btn-primary !px-5 !py-2.5">
-                {t('enroll')}
+              <a {...tg(t('topic_general'), 'menu')} onClick={close} className="btn-primary !px-5 !py-2.5">
+                {t('write_tg')}
               </a>
             </div>
           </motion.div>

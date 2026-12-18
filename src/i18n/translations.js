@@ -1,6 +1,7 @@
 import { themeTranslations } from './themeTranslations.js';
 import { featureTranslations } from './featureTranslations.js';
 import { sectionTranslations } from './sectionTranslations.js';
+import { conversionTranslations } from './conversionTranslations.js';
 
 export const translations = {
   en: {
@@ -325,4 +326,7 @@ for (const code of Object.keys(featureTranslations)) {
 }
 for (const code of Object.keys(themeTranslations)) {
   translations[code] = { ...translations[code], ...themeTranslations[code] };
+}
+for (const code of Object.keys(conversionTranslations)) {
+  translations[code] = { ...translations[code], ...conversionTranslations[code] };
 }

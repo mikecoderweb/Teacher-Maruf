@@ -2,7 +2,8 @@ import { useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { ArrowRight, Check, Download, Eye, Quote } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
-import { BOOK_REVIEW, CONTACT, PAYMENT } from '../data/content.js';
+import { BOOK_REVIEW, PAYMENT } from '../data/content.js';
+import { useTelegram } from '../lib/useTelegram.js';
 import Reveal from './Reveal.jsx';
 import SectionHeading from './SectionHeading.jsx';
 import Modal from './Modal.jsx';
@@ -16,6 +17,7 @@ const BOOKS = [
 
 function BookCard({ book, onPreview }) {
   const { t } = useLanguage();
+  const tg = useTelegram();
   const p = book.prefix;
 
   return (
@@ -64,7 +66,7 @@ function BookCard({ book, onPreview }) {
             )}
           </div>
 
-          <a href={CONTACT.telegramUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-3 w-full">
+          <a {...tg(t('topic_book', t(`${p}_title`)), 'book')} className="btn-primary mt-3 w-full">
             {t('order_now')} <ArrowRight size={16} aria-hidden="true" />
           </a>
         </div>
@@ -75,6 +77,7 @@ function BookCard({ book, onPreview }) {
 
 function BookPreview({ book, onClose }) {
   const { t } = useLanguage();
+  const tg = useTelegram();
   const p = book.prefix;
 
   return (
@@ -122,7 +125,7 @@ function BookPreview({ book, onClose }) {
               <span className="text-3xl font-extrabold text-ink">{formatPrice(PAYMENT.bookPrice)}</span>
               <span className="text-sm font-semibold text-ink/50">{t('sum')}</span>
             </div>
-            <a href={CONTACT.telegramUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-5 w-full">
+            <a {...tg(t('topic_book', t(`${p}_title`)), 'book-preview')} className="btn-primary mt-5 w-full">
               {t('order_now')} <ArrowRight size={16} aria-hidden="true" />
             </a>
           </div>

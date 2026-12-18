@@ -3,6 +3,7 @@ import { AnimatePresence } from 'framer-motion';
 import { BadgeCheck } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
 import { CHANNELS, REVIEW_SHOTS } from '../data/content.js';
+import { useTelegram } from '../lib/useTelegram.js';
 import Reveal from './Reveal.jsx';
 import SectionHeading from './SectionHeading.jsx';
 import Lightbox from './Lightbox.jsx';
@@ -29,6 +30,7 @@ function ContactCard({ href, label, handle }) {
 
 export default function Registration() {
   const { t } = useLanguage();
+  const tg = useTelegram();
   const [activeShot, setActiveShot] = useState(null);
   const closeShot = () => setActiveShot(null);
 
@@ -53,6 +55,9 @@ export default function Registration() {
           </Reveal>
 
           <Reveal delay={0.1} className="flex flex-col gap-4 lg:col-span-5">
+            <a {...tg(t('topic_ielts'), 'registration')} className="btn-primary !min-h-[3.5rem] !text-base">
+              {t('write_tg')}
+            </a>
             <ContactCard href={CHANNELS.idpUrl} label={t('reg_idp')} handle={CHANNELS.idpHandle} />
             <ContactCard href={CHANNELS.britishUrl} label={t('reg_british')} handle={CHANNELS.britishHandle} />
           </Reveal>

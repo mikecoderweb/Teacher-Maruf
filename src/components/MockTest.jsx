@@ -1,6 +1,7 @@
 import { ArrowUpRight, Check, Mic, Send } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
-import { CHANNELS, CONTACT, PAYMENT } from '../data/content.js';
+import { CHANNELS, PAYMENT } from '../data/content.js';
+import { useTelegram } from '../lib/useTelegram.js';
 import Reveal from './Reveal.jsx';
 import SectionHeading from './SectionHeading.jsx';
 
@@ -8,6 +9,7 @@ const formatPrice = (value) => value.toLocaleString('de-DE');
 
 export default function MockTest() {
   const { t } = useLanguage();
+  const tg = useTelegram();
 
   return (
     <section id="mock" className="scroll-mt-24 bg-panel py-24 lg:py-32">
@@ -44,7 +46,7 @@ export default function MockTest() {
               <p className="relative mt-3 leading-relaxed text-ink/65">{t('mock_book_text')}</p>
 
               <div className="relative mt-auto grid gap-3 pt-10 sm:grid-cols-2">
-                <a href={CONTACT.telegramUrl} target="_blank" rel="noopener noreferrer" className="btn-primary w-full">
+                <a {...tg(t('topic_mock'), 'mock')} className="btn-primary w-full">
                   <Send size={16} aria-hidden="true" /> {t('mock_admin')}
                 </a>
                 <a href={CHANNELS.mockChannelUrl} target="_blank" rel="noopener noreferrer" className="btn-outline w-full">

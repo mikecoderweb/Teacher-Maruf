@@ -1,6 +1,7 @@
 import { Phone } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
 import { CONTACT } from '../data/content.js';
+import { useTelegram } from '../lib/useTelegram.js';
 import Reveal from './Reveal.jsx';
 import SectionHeading from './SectionHeading.jsx';
 import { InstagramIcon, TelegramIcon, YoutubeIcon } from './icons.jsx';
@@ -25,6 +26,7 @@ function ChannelLink({ href, icon, label, value, external = false, wide = false 
 
 export default function Contact() {
   const { t } = useLanguage();
+  const tg = useTelegram();
 
   return (
     <section id="contact" className="scroll-mt-24 bg-deep py-24 lg:py-32">
@@ -78,7 +80,7 @@ export default function Contact() {
             </span>
             <h3 className="mt-6 text-2xl font-bold text-ink">{t('dm_title')}</h3>
             <p className="mt-3 leading-relaxed text-ink/65">{t('dm_text')}</p>
-            <a href={CONTACT.telegramUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-auto w-full">
+            <a {...tg(t('topic_general'), 'contact')} className="btn-primary mt-auto w-full">
               {t('dm_button')}
             </a>
           </div>

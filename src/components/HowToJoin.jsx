@@ -1,12 +1,13 @@
 import { ArrowRight } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
-import { CONTACT } from '../data/content.js';
+import { useTelegram } from '../lib/useTelegram.js';
 import Reveal from './Reveal.jsx';
 import SectionHeading from './SectionHeading.jsx';
 import { TelegramIcon } from './icons.jsx';
 
 export default function HowToJoin() {
   const { t } = useLanguage();
+  const tg = useTelegram();
 
   return (
     <section className="bg-panel py-24 text-ink lg:py-32">
@@ -29,9 +30,7 @@ export default function HowToJoin() {
 
         <Reveal className="mt-14 flex justify-center">
           <a
-            href={CONTACT.telegramUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            {...tg(t('topic_general'), 'how-to-join')}
             className="inline-flex items-center gap-3 rounded-full bg-panel px-7 py-3.5 text-sm font-semibold text-ink transition hover:bg-gold hover:text-ink"
           >
             <TelegramIcon className="h-5 w-5" />

@@ -112,11 +112,11 @@ export const COURSES = [
 
 // Verified IELTS Speaking results from students' screenshots (first name + initial only).
 export const RESULTS = [
-  { id: 'r1', name: 'Musharraf A.', exam: 'IELTS Academic', image: '/results/musharraf.png', scores: { listening: 8.5, reading: 7.5, writing: 7.0, speaking: 8.5, overall: 8.0 } },
-  { id: 'r2', name: 'Manzura', exam: 'IELTS Academic', image: '/results/manzura.png', scores: { listening: 7.5, reading: 6.5, writing: 6.0, speaking: 7.0, overall: 7.0 } },
-  { id: 'r3', name: 'Marhabo', exam: 'IELTS Academic', image: '/results/marhabo.png', scores: { listening: 7.0, reading: 7.5, writing: 6.0, speaking: 8.0, overall: 7.0 } },
-  { id: 'r4', name: 'Shakhzod J.', exam: 'IELTS Academic', image: '/results/shakhzod.png', scores: { listening: 7.5, reading: 7.0, writing: 6.0, speaking: 7.0, overall: 7.0 } },
-  { id: 'r5', name: 'Zukhra I.', exam: 'IELTS Academic', image: '/results/zukhra.png', scores: { listening: 6.0, reading: 5.0, writing: 6.0, speaking: 7.5, overall: 6.0 } },
+  { id: 'r1', name: 'Musharraf A.', exam: 'IELTS Academic', image: '/results/musharraf-full.jpg', scores: { listening: 8.5, reading: 7.5, writing: 7.0, speaking: 8.5, overall: 8.0 } },
+  { id: 'r2', name: 'Manzura', exam: 'IELTS Academic', image: '/results/manzura-full.jpg', scores: { listening: 7.5, reading: 6.5, writing: 6.0, speaking: 7.0, overall: 7.0 } },
+  { id: 'r3', name: 'Marhabo', exam: 'IELTS Academic', image: '/results/marhabo-full.jpg', scores: { listening: 7.0, reading: 7.5, writing: 6.0, speaking: 8.0, overall: 7.0 } },
+  { id: 'r4', name: 'Shakhzod J.', exam: 'IELTS Academic', image: '/results/shakhzod-full.jpg', scores: { listening: 7.5, reading: 7.0, writing: 6.0, speaking: 7.0, overall: 7.0 } },
+  { id: 'r5', name: 'Zukhra I.', exam: 'IELTS Academic', image: '/results/zukhra-full.jpg', scores: { listening: 6.0, reading: 5.0, writing: 6.0, speaking: 7.5, overall: 6.0 } },
 ];
 
 // Student messages from screenshots. "original" keeps the student's wording.

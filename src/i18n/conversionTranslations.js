@@ -10,7 +10,7 @@ export const conversionTranslations = {
 
     nav_faq: 'Savollar',
     write_tg: 'Telegramda yozish',
-    hero_title: 'Ingliz tilida gapiring va IELTS’da yuqori ball oling.',
+    hero_title: 'English Speaking Coach',
     hero_sub: 'Teacher Maruf bilan speaking kurslari, kitoblar, mock test va IELTS’ga ro‘yxatdan o‘tish — hammasi bir joyda.',
     hero_cta: 'Telegramda yozish',
     hero_cta2: 'Kurs narxlarini ko‘rish',
@@ -116,7 +116,7 @@ export const conversionTranslations = {
 
     nav_faq: 'Вопросы',
     write_tg: 'Написать в Telegram',
-    hero_title: 'Говорите по-английски и получите высокий балл IELTS.',
+    hero_title: 'English Speaking Coach',
     hero_sub: 'Курсы speaking, книги, мок-тест и помощь с регистрацией на IELTS с Teacher Maruf, всё в одном месте.',
     hero_cta: 'Написать в Telegram',
     hero_cta2: 'Цены на курсы',
